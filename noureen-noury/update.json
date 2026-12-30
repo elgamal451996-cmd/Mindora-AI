@@ -1,7 +1,7 @@
 {
-  "versionName": "2.0.7",
-  "versionCode": 9,
+  "versionName": "2.0.8",
+  "versionCode": 10,
   "apkB64Url": "https://raw.githubusercontent.com/elgamal451996-cmd/Mindora-AI/main/noureen-noury/noureen_noury.apk.b64",
-  "sha256": "17611e24b5ae3b69cbdc96cdb54a5ce8dd278fb9b1dd95b1e64eb82fcac4c887",
-  "notes": "قسم خاص Drums & DJ Studio: درامز وإيقاعات جاهزة وDJ Mixer بانتقالات وسكراتش ومؤثرات، تسجيل وتصدير المكس كأغنية مستقلة، ومشغل عائم Floating Player فوق التطبيقات الأخرى"
+  "sha256": "d508710c7742a7dd542d25ef6cc35108bf44318aef7b6c58789560a91928f45d",
+  "notes": "استوديو مستقل ومتكامل: DRUMS ONLY طقم يدوي كامل تعزفه بنفسك، DJ ONLY بقرصين وسكراتش ومزامنة وLoop وEQ ومؤثرات ومشاريع، DRUMS+DJ معًا، ORG شرقي بمزمار جديد صوتًا رئيسيًا و24 سيت حظ بأسلوب عبد السلام وأوشا ومقامات بربع تون وإيقاعات شرقية، وناي بثقوب ونفس وانزلاق — كلها مدمجة مع المشغل والتسجيل والتصدير والحفظ"
 }
