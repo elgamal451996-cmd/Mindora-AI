@@ -1,9 +1,9 @@
 {
-  "versionName": "4.3.8",
-  "versionCode": 17,
+  "versionName": "4.3.9",
+  "versionCode": 18,
   "apkB64Url": "https://raw.githubusercontent.com/elgamal451996-cmd/Mindora-AI/main/mindora.apk.b64",
   "apkUrl": "https://raw.githubusercontent.com/elgamal451996-cmd/Mindora-AI/main/mindora.apk",
-  "sha256": "3161fe161572eb2ed9449d38731b140279c71378e815f2adb9be177dc4a8acd5",
-  "size": 341617,
-  "notes": "إصلاح كاش فحص التحديث: طلب update.json وحزمة التحديث مع كسر كاش (طابع زمني وترويسات no-cache) في الواجهة والجسر Native، فلا يقول التطبيق «محدّث» بينما يوجد إصدار أحدث."
+  "sha256": "70d862d7bde556d8b554670aa60cc9a11e3557d96a85859ccf0161c1e167f3eb",
+  "size": 353905,
+  "notes": "مشغل موسيقى متطور بقوائم تشغيل: مكتبة من ملفات الهاتف بصلاحيتك وروابط وملفات تضيفها وأغاني MINDORA المولدة، قوائم متعددة إنشاء وتسمية وحذف وإضافة وإزالة وترتيب، تشغيل وإيقاف والتالي والسابق وخلط وتكرار وشريط تقدم وسرعة، بحث وفرز ومفضلة وسجل استماع، وتشغيل في الخلفية بإشعار تحكم أندرويد."
 }
