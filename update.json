@@ -1,0 +1,9 @@
+{
+  "versionName": "4.3.5",
+  "versionCode": 14,
+  "apkB64Url": "https://raw.githubusercontent.com/elgamal451996-cmd/Mindora-AI/main/mindora.apk.b64",
+  "apkUrl": "https://raw.githubusercontent.com/elgamal451996-cmd/Mindora-AI/main/mindora.apk",
+  "sha256": "099f1f82f1e2aef7d472f621a69868d088563b1a2cc4bf910fb7dc17fde04055",
+  "size": 337521,
+  "notes": "تفعيل قناة التحديث الأونلاين الرسمية من مستودع Mindora-AI: فحص تلقائي عند الفتح وتنزيل داخل التطبيق وفك base64 وتحقق SHA-256 ثم مثبت أندرويد، مع إصلاح اتصال Gemini والتحدث الأونلاين."
+}
