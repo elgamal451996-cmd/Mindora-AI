@@ -1,9 +1,9 @@
 {
-  "versionName": "4.3.7",
-  "versionCode": 16,
+  "versionName": "4.3.8",
+  "versionCode": 17,
   "apkB64Url": "https://raw.githubusercontent.com/elgamal451996-cmd/Mindora-AI/main/mindora.apk.b64",
   "apkUrl": "https://raw.githubusercontent.com/elgamal451996-cmd/Mindora-AI/main/mindora.apk",
-  "sha256": "e3a72cc4691cc369df1df5115dd941ee8222bca3d898581dffc4ff9777d90163",
-  "size": 337521,
-  "notes": "إصلاح خطأ 503 عند اختبار Gemini: تبديل تلقائي بين عدة نماذج سريعة عند الازدحام، واعتبار رد المزود غير المصادقة دليل وصول فلا يفشل الفحص بسبب نموذج مزدحم، مع بقاء الفحص سريعًا والمفتاح محفوظًا فورًا."
+  "sha256": "3161fe161572eb2ed9449d38731b140279c71378e815f2adb9be177dc4a8acd5",
+  "size": 341617,
+  "notes": "إصلاح كاش فحص التحديث: طلب update.json وحزمة التحديث مع كسر كاش (طابع زمني وترويسات no-cache) في الواجهة والجسر Native، فلا يقول التطبيق «محدّث» بينما يوجد إصدار أحدث."
 }
