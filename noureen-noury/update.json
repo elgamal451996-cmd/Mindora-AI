@@ -1,7 +1,7 @@
 {
-  "versionName": "2.0.1",
-  "versionCode": 3,
+  "versionName": "2.0.2",
+  "versionCode": 4,
   "apkB64Url": "https://raw.githubusercontent.com/elgamal451996-cmd/Mindora-AI/main/noureen-noury/noureen_noury.apk.b64",
-  "sha256": "4b824dacf0159a2e8f8e796b5ce5a285b7f611ab93fee3b4053a3a12d8deec9d",
-  "notes": "يوتيوب كامل داخل التطبيق، إصلاح ظهور كل الأغاني، المضاف حديثًا آخر 30 يومًا فقط، صفوف أصغر وتمرير سلس"
+  "sha256": "5652a46c34a26251c29f35b4c8c350e1d534efc0680ee98b4ea6a2a0be9cff53",
+  "notes": "يوتيوب يفتح كاملًا مباشرة دون صفحة وسيطة، زر عائم للعودة للمشغل دون إغلاق الفيديو، استكمال آخر صفحة يوتيوب وآخر أغنية، وضع سيارة بأزرار ضخمة، وحذف البحث الصوتي"
 }
