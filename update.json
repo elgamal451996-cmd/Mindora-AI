@@ -1,9 +1,9 @@
 {
-  "versionName": "4.3.5",
-  "versionCode": 14,
+  "versionName": "4.3.6",
+  "versionCode": 15,
   "apkB64Url": "https://raw.githubusercontent.com/elgamal451996-cmd/Mindora-AI/main/mindora.apk.b64",
   "apkUrl": "https://raw.githubusercontent.com/elgamal451996-cmd/Mindora-AI/main/mindora.apk",
-  "sha256": "099f1f82f1e2aef7d472f621a69868d088563b1a2cc4bf910fb7dc17fde04055",
+  "sha256": "86405d957506c142892407dbd148ad933009417af22c2716077f88f17993ca43",
   "size": 337521,
-  "notes": "تفعيل قناة التحديث الأونلاين الرسمية من مستودع Mindora-AI: فحص تلقائي عند الفتح وتنزيل داخل التطبيق وفك base64 وتحقق SHA-256 ثم مثبت أندرويد، مع إصلاح اتصال Gemini والتحدث الأونلاين."
+  "notes": "فحص مفتاح أسرع: طلب خفيف مباشر لنموذج سريع ونجاح فوري عند أول رد، حفظ المفتاح فورًا قبل الفحص، إعادة محاولة تلقائية للشبكات البطيئة، وإزالة تكرار أزرار إعادة المحاولة."
 }
