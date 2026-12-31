@@ -1,7 +1,1 @@
-{
-  "versionName": "2.0.11",
-  "versionCode": 13,
-  "apkB64Url": "https://raw.githubusercontent.com/elgamal451996-cmd/Mindora-AI/main/noureen-noury/noureen_noury.apk.b64",
-  "sha256": "d60732d56ba76fb01148a1b43b220ea6edffa4cb851b7bccd5791886f1c6b913",
-  "notes": "حذف قسم الأورج الشرقي كاملًا وأقسام المسلسلات والأفلام نهائيًا. إضافة ويدجت الشاشة الرئيسية للتحكم في الأغنية دون فتح التطبيق، وثيمات ألوان للمشغل تختارها وتُحفظ وتطبق فورًا، وانتقال ناعم بين الأغاني دون فاصل صمت قابل للضبط والإيقاف من الإعدادات. يوتيوب والمشغل وبقية التطبيق وبياناتك كما هي"
-}
+{"apkB64Url":"https://raw.githubusercontent.com/elgamal451996-cmd/Mindora-AI/main/noureen-noury/noureen_noury.apk.b64","notes":"نقل علامة بحث يوتيوب لأسفل بمقدار 1 سم تقريبًا. كل شيء آخر وبياناتك كما هي","sha256":"03f5df920248ca4b933cf5cadc792561a222892c32a2f90a3c7b7320f0998631","versionCode":14,"versionName":"2.0.12"}
