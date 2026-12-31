@@ -1,7 +1,7 @@
 {
-  "versionName": "2.0.5",
-  "versionCode": 8,
+  "versionName": "2.0.6",
+  "versionCode": 9,
   "apkB64Url": "https://raw.githubusercontent.com/elgamal451996-cmd/Mindora-AI/main/sawti/sawti.apk.b64",
-  "sha256": "eee2a9fd166a26ade141a9662d0bba5a1ccccd0c565b574878fb8cc6f042c941",
-  "notes": "وضع راوٍ للروايات، كلمات فقط، تشكيل تلقائي، طبيعة وعصافير حقيقية CC0، نقاء وقوة صوت، تحديث أونلاين"
+  "sha256": "707dcb683ad93aac8015282e2f66ff5ee91525008421124a12581979cc91dc39",
+  "notes": "حالة ElevenLabs الصادقة: الاستنساخ يحتاج خطة Starter وصلاحية voices_write، والربط عبر خادمك الآمن دون مفتاح في APK"
 }
