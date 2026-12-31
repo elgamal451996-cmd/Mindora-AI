@@ -1,1 +1,7 @@
-{"apkB64Url": "https://raw.githubusercontent.com/elgamal451996-cmd/Mindora-AI/main/noureen-noury/noureen_noury.apk.b64", "notes": "Noureen Noury بواجهة X1 Player: قائمة متحركة وسلسة وعناصر تحكم طبق الأصل، وبياناتك محفوظة", "sha256": "6407ffd3a164749f7a57b607782861b8b4e22e68daf63281c232e5e5f93ece0a", "versionCode": 21, "versionName": "2.0.19"}
+{
+  "apkB64Url": "https://raw.githubusercontent.com/elgamal451996-cmd/Mindora-AI/main/noureen-noury/noureen_noury.apk.b64",
+  "notes": "حذف أيقونة التلفزيون والعناصر غير المهمة، مع بقاء القائمة والبحث والتبويبات وعناصر التحكم وتصميم X1. مشغل موسيقى وفيديو فقط وبياناتك محفوظة",
+  "sha256": "88244529f68c91676f5db4ba77970f3915ee5458c46e106166d85bfeff00b4d0",
+  "versionCode": 22,
+  "versionName": "2.0.20"
+}
