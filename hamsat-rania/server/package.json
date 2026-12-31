@@ -1,0 +1,1 @@
+{"description":"خادم توليد رسائل همسات إلى رانيا — المفتاح على الخادم فقط","engines":{"node":">=18"},"main":"server.js","name":"hamsat-rania-generation-server","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
