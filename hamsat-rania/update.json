@@ -1,0 +1,8 @@
+{
+  "versionCode": 6,
+  "versionName": "1.0.4",
+  "apkUrl": "https://raw.githubusercontent.com/elgamal451996-cmd/Mindora-AI/main/hamsat-rania/hamsat_rania.apk.b64",
+  "sha256": "9179b6c0ba61ec786c9edfb3161c9f4e052f0aeda96cdfd895341eb409452efe",
+  "size": 378616,
+  "notes": "إصلاح الإرسال التلقائي مع الاسم المقصوص، تعلّم اسم المحادثة، حزمة الخادم داخل التطبيق، تحديث أونلاين داخل التطبيق"
+}
