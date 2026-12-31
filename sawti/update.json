@@ -1,7 +1,7 @@
 {
-  "versionName": "2.0.6",
-  "versionCode": 9,
+  "versionName": "2.0.7",
+  "versionCode": 10,
   "apkB64Url": "https://raw.githubusercontent.com/elgamal451996-cmd/Mindora-AI/main/sawti/sawti.apk.b64",
-  "sha256": "707dcb683ad93aac8015282e2f66ff5ee91525008421124a12581979cc91dc39",
-  "notes": "حالة ElevenLabs الصادقة: الاستنساخ يحتاج خطة Starter وصلاحية voices_write، والربط عبر خادمك الآمن دون مفتاح في APK"
+  "sha256": "edf44a30bd75c7187486cb17247d19a3be45368d1ac4e658663a7e7494d335bd",
+  "notes": "مزودو استنساخ مجانيون Hakim وGradium وGandr مع عرض الرصيد والتبديل التلقائي عند نفاد أحدهما"
 }
